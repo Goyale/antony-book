@@ -61,7 +61,7 @@
   /* ---------- hero ---------- */
   header.hero{background:var(--ink);color:#eef1f5;padding:96px 0 84px;position:relative;overflow:hidden}
   .hero .wrap{display:grid;grid-template-columns:1fr 240px;gap:56px;align-items:center}
-  @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+  @media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:30px}.hero .wrap>div:first-child{order:2}.portrait{order:1}}
   .eyebrow{
     font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.14em;
     text-transform:uppercase;color:var(--amber);margin-bottom:22px;display:block;
@@ -96,7 +96,7 @@
   /* ▶ TOI : remplace le bloc .initials par
      <img src="URL_DE_TA_PHOTO.jpg" alt="Portrait d'Antony Saadoun" style="width:100%;height:100%;object-fit:cover">  */
   .initials{font-family:'Archivo',sans-serif;font-weight:800;font-size:4rem;color:var(--amber);letter-spacing:-.03em}
-  @media(max-width:820px){.portrait{display:none}}
+  @media(max-width:820px){.portrait{width:172px;height:172px;justify-self:center}}
   .hero-meta{
     margin-top:46px;padding-top:26px;border-top:1px solid var(--line-dark);
     display:flex;gap:34px;flex-wrap:wrap;
@@ -210,6 +210,7 @@
     <div class="nav-name">ANTONY SAADOUN<span>.</span></div>
     <div class="nav-links">
       <a href="#mission">MISSION 2025</a>
+      <a href="#conseil">CONSEIL</a>
       <a href="#parcours">PARCOURS</a>
       <a href="#elsi">ELSI POKER</a>
       <a href="#competences">COMPÉTENCES</a>
@@ -221,9 +222,9 @@
 <header class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow">Book — Chef de projet · Paris</span>
+      <span class="eyebrow">Book — Chef de projet &amp; consultant freelance · Paris</span>
       <h1>Je construis les outils<br>qui font <em>vendre</em>.</h1>
-      <p class="lede">Profil finance &amp; produit, formé aux stratégies financières et à la fintech. Pendant un an, j'ai structuré de zéro le système d'information commercial d'une startup de courtage en énergie — pricing, CRM, automatisations, formation des équipes.</p>
+      <p class="lede">Profil finance &amp; produit, formé aux stratégies financières et à la fintech. Pendant un an, j'ai structuré de zéro le système d'information commercial d'une startup de courtage en énergie — pricing, CRM, automatisations, formation des équipes. Aujourd'hui, j'accompagne en <b>freelance</b> des entreprises qui veulent <b>optimiser leurs processus</b> : de l'audit du terrain jusqu'à la mise en œuvre.</p>
       <div class="cta-row">
         <a class="btn btn-amber" href="#mission">Voir la mission principale</a>
         <a class="btn btn-ghost" href="#contact">Me contacter</a>
@@ -234,10 +235,9 @@
         <span>LANGUES — <b>FR · EN (TOEIC 920) · ES</b></span>
       </div>
     </div>
-    <div class="portrait" aria-hidden="true">
-      <!-- ▶ TOI : remplace la div ci-dessous par ta photo :
-           <img src="photo.jpg" alt="Portrait d'Antony Saadoun" style="width:100%;height:100%;object-fit:cover"> -->
-      <div class="initials">AS</div>
+    <div class="portrait">
+      <img src="photo.png" alt="Portrait d'Antony Saadoun" style="width:100%;height:100%;object-fit:cover;object-position:center top"
+           onerror="this.style.display='none';this.parentNode.insertAdjacentHTML('beforeend','&lt;div class=&quot;initials&quot;&gt;AS&lt;/div&gt;')">
     </div>
   </div>
 </header>
@@ -326,11 +326,46 @@
   </div>
 </section>
 
+<!-- ============ CONSEIL / FREELANCE ============ -->
+<section id="conseil" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Dossier 02 — En cours</span>
+      <h2>Freelance : conseil &amp; optimisation de processus</h2>
+      <p>Depuis 2025, j'accompagne des entreprises qui veulent gagner en efficacité opérationnelle : comprendre ce qui coince, choisir les bons outils, automatiser ce qui doit l'être — et embarquer les équipes qui s'en serviront.</p>
+    </div>
+
+    <div class="dossier reveal">
+      <div class="dossier-top">
+        <div>
+          <h3>De l'audit du processus à sa mise en œuvre</h3>
+          <div class="role">Un conseil opérationnel, pas seulement stratégique</div>
+        </div>
+        <div class="stamp">FREELANCE · 2025 → EN COURS</div>
+      </div>
+      <p>Ma conviction : un processus ne s'optimise pas sur une slide. J'interviens sur le terrain — je cartographie l'existant, j'identifie les frictions et les ressaisies, je conçois le nouveau flux, je déploie l'outillage et je forme les personnes. La même méthode que celle qui a structuré le SI d'une startup en un an, appliquée mission par mission.</p>
+      <ul class="worklist">
+        <li><b>Audit &amp; cartographie des processus</b> — repérer les tâches manuelles, les doubles saisies et les sources de vérité concurrentes qui coûtent du temps et créent des erreurs.</li>
+        <li><b>Structuration du système d'information</b> — CRM, téléphonie, signature électronique, séquences : choisir, paramétrer, intégrer, faire converger vers une seule source de vérité.</li>
+        <li><b>Automatisation &amp; outillage no-code</b> — supprimer les ressaisies, chaîner les outils entre eux (agenda, e-mails, statuts), fiabiliser la donnée.</li>
+        <li><b>Conduite du changement &amp; formation</b> — produire les supports, former les équipes, faire adopter l'outil plutôt que de l'imposer : le levier qui fait qu'un processus tient dans le temps.</li>
+        <li><b>De la stratégie à l'opérationnel</b> — je livre un dispositif qui tourne, pas un rapport. Décision partagée avec la direction à chaque étape.</li>
+      </ul>
+    </div>
+
+    <div class="facts reveal">
+      <div class="fact"><div class="k">Positionnement</div><div class="v">Business · produit · outils</div></div>
+      <div class="fact"><div class="k">Terrains</div><div class="v">Processus, SI commercial, automatisation</div></div>
+      <div class="fact"><div class="k">Livrable</div><div class="v">Un système en marche, adopté par les équipes</div></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ PARCOURS ============ -->
 <section id="parcours" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Dossiers 02–04 — Parcours</span>
+      <span class="eyebrow">Dossiers 03–04 — Parcours</span>
       <h2>Avant : grands groupes et entrepreneuriat</h2>
     </div>
     <div class="grid">
@@ -353,11 +388,6 @@
           <li>Pilotage d'équipes techniques, créatives et commerciales</li>
           <li>Projets web et e-commerce</li>
         </ul>
-      </div>
-      <div class="card reveal">
-        <h3>Freelance</h3>
-        <div class="when">CONSEIL · 2025 — 2026</div>
-        <p>Accompagnement d'entreprises dans leurs projets de développement, de transformation digitale et d'optimisation des processus — de la stratégie à la mise en œuvre opérationnelle.</p>
       </div>
     </div>
   </div>
@@ -440,8 +470,7 @@
     <div class="contact-row">
       <a href="mailto:antonybs@hotmail.fr">antonybs@hotmail.fr</a>
       <a href="tel:+33640591903">+33 6 40 59 19 03</a>
-      <!-- ▶ TOI : mets l'URL exacte de ton profil LinkedIn -->
-      <a href="https://www.linkedin.com/in/antony-saadoun-54586b182/" rel="noopener">LinkedIn →</a>
+      <a href="https://www.linkedin.com/in/antony-saadoun-54586b182/" target="_blank" rel="noopener">LinkedIn →</a>
     </div>
     <div class="fine">
       <span>ANTONY SAADOUN — BOOK 2026</span>
